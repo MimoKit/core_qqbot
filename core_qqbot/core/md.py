@@ -20,8 +20,8 @@
 
 from __future__ import annotations
 
-from collections.abc import Iterable
 from urllib.parse import quote as urlquote
+from collections.abc import Iterable
 
 # 零宽空格：平台用它表示"再来一个空行"。直接写两个 `\n` 只会被合并成一个。
 ZERO_WIDTH_SPACE = "​"

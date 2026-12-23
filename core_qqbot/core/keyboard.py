@@ -34,8 +34,8 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
 from typing import Any
+from dataclasses import field, dataclass
 
 # 按钮样式：0 灰色线框，1 蓝色线框
 STYLE_GREY = 0

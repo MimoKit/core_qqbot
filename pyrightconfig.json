@@ -1,0 +1,9 @@
+{
+  "include": ["core_qqbot", "tests"],
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "basic",
+  "extraPaths": [
+    "../../../",
+    "../../../gsuid_core"
+  ]
+}

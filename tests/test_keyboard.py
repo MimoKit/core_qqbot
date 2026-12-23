@@ -1,17 +1,17 @@
 """键盘与按钮：结构与平台限制。"""
 from __future__ import annotations
 
-from qgbot import (
+from core_qqbot.core import (
     MAX_ROWS,
     STYLE_BLUE,
     Button,
     Keyboard,
-    callback,
-    command,
     link,
+    command,
+    callback,
+    make_keyboard as kb,
 )
-from qgbot import make_keyboard as kb
-from qgbot.keyboard import PERM_ADMIN, PERM_USER, for_admins, for_users, rows_of
+from core_qqbot.core.keyboard import PERM_USER, PERM_ADMIN, rows_of, for_users, for_admins
 
 
 class TestButtonTypes:

@@ -8,16 +8,16 @@ import hashlib
 
 import pytest
 
-from qgbot.media import (
+from core_qqbot.core.media import (
     MAX_IMAGE_BYTES,
     MediaError,
     MediaImage,
-    build_prepare_body,
     check_size,
     delete_image,
+    upload_image,
+    build_prepare_body,
     parse_list_response,
     resolve_content_type,
-    upload_image,
 )
 
 PNG_BYTES = b"\x89PNG\r\n\x1a\n" + b"\x00" * 100

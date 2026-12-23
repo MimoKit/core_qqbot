@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import pytest
 
-from qgbot import md
+from core_qqbot.core import md
 
 
 class TestTitle:

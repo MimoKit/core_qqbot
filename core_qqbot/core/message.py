@@ -15,8 +15,8 @@ QQ 官方机器人发消息的 body 长这样（群聊 / 单聊）：
 
 from __future__ import annotations
 
-from dataclasses import dataclass
 from typing import Any
+from dataclasses import dataclass
 
 from .keyboard import Keyboard
 

@@ -31,8 +31,8 @@
 from __future__ import annotations
 
 import hashlib
-from dataclasses import dataclass
 from typing import Any, Protocol
+from dataclasses import dataclass
 
 # 支持的图片格式与对应的 MIME。扩展名必须和 MIME 一致，平台会校验。
 SUPPORTED_TYPES: dict[str, str] = {

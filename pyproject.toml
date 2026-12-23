@@ -1,43 +1,25 @@
 [project]
-name = "qqbot-md-sdk"
+name = "core_qqbot"
 version = "0.1.0"
-description = "QQ 官方机器人 Markdown 消息构造 SDK"
+description = "GsCore QQ 官方机器人基础元插件（Markdown、按钮键盘、素材图库与统一凭证配置）"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "MimoKit" }]
-keywords = ["qq", "qqbot", "markdown", "keyboard", "sdk"]
-classifiers = [
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "License :: OSI Approved :: MIT License",
+dependencies = [
+    "httpx>=0.24.0",
 ]
-
-# 纯标准库实现，不引入任何依赖：这个 SDK 只负责拼字符串和 JSON，
-# 不碰网络、不碰框架，方便被任何 bot 框架直接 import。
-dependencies = []
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "pytest-asyncio>=0.24", "ruff>=0.6"]
 
-[project.urls]
-Homepage = "https://github.com/MimoKit/qgbot"
-Repository = "https://github.com/MimoKit/qgbot"
-Issues = "https://github.com/MimoKit/qgbot/issues"
-Documentation = "https://github.com/MimoKit/qgbot/tree/main/docs"
-
-[build-system]
-requires = ["pdm-backend"]
-build-backend = "pdm.backend"
-
-[tool.ruff]
-line-length = 120
-target-version = "py310"
-
-[tool.ruff.lint]
-select = ["E", "F", "I", "W", "UP", "B"]
+[tool.gsuid]
+name = "core_qqbot"
+desc = "QQ 官方机器人基础元插件：统一管理 AppID/AppSecret、官方素材图库上传与 Markdown/按钮构造发送"
+version = "0.1.0"
+kind = "meta"
+provides = "qqbot"
+icon = "ICON.png"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

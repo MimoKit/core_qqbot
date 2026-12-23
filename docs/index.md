@@ -2,34 +2,34 @@
 layout: home
 
 hero:
-  name: qgbot
-  text: QQ 官方机器人的 Markdown 构造 SDK
-  tagline: 把平台那套 markdown 语法、键盘 JSON 和图片上传流程，收敛成可组合的 Python 调用。纯标准库，零运行时依赖，不绑定任何 bot 框架。
+  name: core_qqbot
+  text: GsCore 的 QQ 官方机器人基础元插件
+  tagline: 统一收口 AppID / AppSecret、AccessToken 缓存、官方素材图库上传与 Markdown / 键盘构造发送，供业务插件直接调用。
   actions:
     - theme: brand
-      text: 项目概览
-      link: /qgbot
+      text: 能力说明
+      link: /core_qqbot
     - theme: alt
       text: GitHub
-      link: https://github.com/MimoKit/qgbot
+      link: https://github.com/MimoKit/core_qqbot
 
 features:
+  - icon: 🔑
+    title: 凭证统一收口
+    details: AppID 与 AppSecret 只在 core_qqbot 的 WebConsole 配置页填写一次，支持控制台脱敏，业务插件零重复配置。
+  - icon: 🖼️
+    title: 素材图库与配额管理
+    details: 基于异步 httpx 执行三步预签名上传，内容 SHA-256 持久化台账自动去重，超额按 LRU 自动淘汰释放配额。
   - icon: 🪶
-    title: 零依赖
-    details: 纯标准库实现，不引入任何运行时包，pip install 不拉任何东西。
-  - icon: 🔌
-    title: 不绑框架
-    details: 没有 NoneBot 或自研框架的 import，任何 Python 环境都能直接用。
-  - icon: 🌐
-    title: 不碰网络
-    details: 素材上传只算签名、组请求、解响应，HTTP 由调用方注入，复用你自己的连接池与重试策略。
+    title: 纯净内核分层
+    details: core_qqbot.core 保持零依赖、无网络、不绑框架，所有运行时能力收口在 runtime 层。
   - icon: 📐
-    title: 语法对齐平台
-    details: 分隔线、下划线、图片尺寸、零宽空格、@ 标签这些与标准 md 不同的地方，全部按官方语法生成。
-  - icon: 📏
-    title: 限制可见
-    details: 标题只支持两级、键盘最多 5 行、图片 10 MB、图库 100 张，都以常量形式暴露。
+    title: 语法对齐官方平台
+    details: 分隔线、下划线、图片尺寸、零宽空格与 @ 标签均按 QQ 开放平台规范生成。
+  - icon: 🔌
+    title: 标准化元插件接入
+    details: 声明 kind="meta" 与 provides="qqbot"，支持 require_plugins / recommend_plugins 与 import_api。
   - icon: 🧪
-    title: 结构可测
-    details: 89 个用例覆盖每一处语法与上传流程，不需要起 mock server。
+    title: 可离线单测
+    details: 核心语法、上传协议、按钮转换与运行时缓存均可通过单元测试离线验证。
 ---

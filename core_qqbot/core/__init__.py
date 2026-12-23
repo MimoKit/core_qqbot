@@ -20,19 +20,19 @@ Python API，让插件不用手拼字符串字面量。
 """
 
 from . import md
+from .media import Transport, MediaError, MediaImage, delete_image, upload_image
+from .message import Message, markdown_payload, markdown_with_keyboard
 from .keyboard import (
     MAX_ROWS,
     STYLE_BLUE,
     STYLE_GREY,
     Button,
     Keyboard,
-    callback,
-    command,
     link,
+    command,
+    callback,
     make_keyboard,
 )
-from .media import MediaError, MediaImage, Transport, delete_image, upload_image
-from .message import Message, markdown_payload, markdown_with_keyboard
 
 __version__ = "0.1.0"
 

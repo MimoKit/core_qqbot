@@ -6,17 +6,17 @@
 """
 from __future__ import annotations
 
-import json
 import sys
+import json
 from pathlib import Path
 
 # 正文里有零宽空格（平台的空行语法），GBK 控制台打不出来
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "core_qqbot"))
 
-from qgbot import command, link, make_keyboard, md  # noqa: E402
-from qgbot.message import Message  # noqa: E402
+from core import md, link, command, make_keyboard  # noqa: E402
+from core.message import Message  # noqa: E402
 
 
 def build_fortune_card(user_openid: str, role_name: str, image_url: str) -> Message:
